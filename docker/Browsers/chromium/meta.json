@@ -1,0 +1,12 @@
+{
+  "name": "Chromium Browser",
+  "category": "Browsers",
+  "description": "Isolated Chromium web browser accessible via browser (LinuxServer.io Selkies Web Desktop).",
+  "author": "XenoElectronics",
+  "tags": [
+    "browser",
+    "chromium",
+    "web-desktop",
+    "linuxserver"
+  ]
+}

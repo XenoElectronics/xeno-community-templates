@@ -1,0 +1,12 @@
+{
+  "name": "Bambu Studio",
+  "category": "Creative",
+  "description": "3D printer slicer (Bambu Lab) accessible via browser (LinuxServer.io Selkies Web Desktop).",
+  "author": "XenoElectronics",
+  "tags": [
+    "3d-printing",
+    "cad",
+    "slicer",
+    "linuxserver"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Brave Browser",
+  "category": "Browsers",
+  "description": "Isolated Brave web browser accessible via browser (LinuxServer.io Selkies Web Desktop).",
+  "author": "XenoElectronics",
+  "tags": [
+    "browser",
+    "privacy",
+    "web-desktop",
+    "linuxserver"
+  ]
+}

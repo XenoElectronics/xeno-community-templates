@@ -1,0 +1,25 @@
+services:
+  chromium:
+    image: lscr.io/linuxserver/chromium:latest
+    container_name: chromium
+    restart: unless-stopped
+    shm_size: "1gb"
+    security_opt:
+      - no-new-privileges:true
+      - seccomp:unconfined
+    environment:
+      - PUID=${PUID:-1000}
+      - PGID=${PGID:-1000}
+      - TZ=${TZ:-Europe/Berlin}
+      - CUSTOM_USER=${CUSTOM_USER:-}
+      - PASSWORD=${PASSWORD:-}
+    volumes:
+      - ./data/config:/config
+    ports:
+      - "${CHROMIUM_HTTP_PORT:-3030}:3000"
+      - "${CHROMIUM_HTTPS_PORT:-3031}:3001"
+    deploy:
+      resources:
+        limits:
+          cpus: '${CHROMIUM_CPU_LIMIT:-2.00}'
+          memory: ${CHROMIUM_MEM_LIMIT:-2G}

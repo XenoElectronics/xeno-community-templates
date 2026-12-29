@@ -1,0 +1,12 @@
+{
+  "name": "Blender",
+  "category": "Creative",
+  "description": "Open-source 3D creation suite accessible via browser (LinuxServer.io Selkies Web Desktop).",
+  "author": "XenoElectronics",
+  "tags": [
+    "3d",
+    "modeling",
+    "rendering",
+    "linuxserver"
+  ]
+}
