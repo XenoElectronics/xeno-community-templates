@@ -1,0 +1,13 @@
+{
+  "name": "BookStack",
+  "category": "Documentation",
+  "description": "Self-hosted wiki and documentation platform with MariaDB backend (LinuxServer.io).",
+  "author": "XenoElectronics",
+  "tags": [
+    "wiki",
+    "documentation",
+    "knowledge-base",
+    "mariadb",
+    "linuxserver"
+  ]
+}
